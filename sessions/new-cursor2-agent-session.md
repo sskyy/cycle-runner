@@ -107,7 +107,7 @@ bash prompt/skill/new_cursor2_agent_session.sh -w /path/to/workspace $'第一行
 ### 2026-07-22（严格 frontmost 路径，历史）
 
 ```bash
-bash prompt/skill/new_cursor2_agent_session.sh -w /Users/camus/Work/medeo/mesh \
+bash prompt/skill/new_cursor2_agent_session.sh -w $HOME/Work/medeo/mesh \
   "请只回复：cursor2_new_session_test_ok_20260722b"
 ```
 
